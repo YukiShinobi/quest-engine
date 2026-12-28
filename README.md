@@ -68,9 +68,8 @@ npm test
 
 <div align="center"><sub>YukiShinobi // progression logic belongs in the domain, not buried in a screen.</sub></div>
 
+## Reproduce the result
 
-## Scope and maintenance — October 2026
+A quest remains locked when prerequisites are missing; the complete fixture proceeds from unlock to turn-in after two wins and produces a 100 XP reward. Reward state is local to the engine; production payout idempotency and persistence need separate guarantees.
 
-A reusable quest state-machine experiment. Confirm durable persistence, idempotent reward claims and concurrency handling before plugging it into a real progression economy.
-
-This repository is separate from the current featured products: [Project Creation](https://github.com/YukiShinobi/project-creation), [Veyra](https://github.com/YukiShinobi/YukiShinobi-veyra), and [Simply Management](https://github.com/YukiShinobi/SIMPLYMANAGEMENT-WEBSITE). Its README does not constitute verification of a live production deployment.
+Local verification (28 December 2026): `npm test`; **2 tests passed** using Node 24. The suite checks the local implementation, not a deployed service.
